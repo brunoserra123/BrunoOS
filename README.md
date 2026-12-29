@@ -1,6 +1,12 @@
-# BrunoOS 0.1.3
+# BrunoOS 0.1.4
 
 Menu de jogos e aplicativos instalados no cartão SD da família Nintendo 3DS e 2DS. Versão experimental para Luma3DS. O menu continua disponível sem Wi-Fi.
+
+## Teste de atualização 0.1.4
+
+Esta revisão acrescenta o botão **Atualizar** no canto superior esquerdo da tela de toque da biblioteca. Toque nele ou aperte **SELECT** para consultar a versão disponível. O download e a instalação continuam exigindo confirmação. A inicialização do console e a saída dos jogos permanecem iguais.
+
+Quem já usa a versão 0.1.3 pode fazer o primeiro teste com **SELECT** e instalar 0.1.4 pelo Wi-Fi. O novo botão aparece após a atualização, ao reabrir o BrunoOS pelo ícone do HOME.
 
 ## Instalação
 
@@ -12,7 +18,7 @@ Menu de jogos e aplicativos instalados no cartão SD da família Nintendo 3DS e 
 
 Ao abrir, o menu consulta [version.txt](./version.txt) pelo Wi-Fi. Pressione **SELECT** para ver o resultado. Se houver uma versão mais nova, siga as opções de **A** para abrir o auxiliar, baixar o arquivo e confirmar a instalação. Mantenha o console ligado durante a gravação.
 
-O auxiliar verifica a conexão HTTPS, o tamanho, o SHA-256, o identificador e a revisão do pacote. Só atualiza o BrunoOS já instalado no SD. A revisão atual é **3**. Se o relógio estiver incorreto, a conexão HTTPS pode falhar.
+O auxiliar verifica a conexão HTTPS, o tamanho, o SHA-256, o identificador e a revisão do pacote. Só atualiza o BrunoOS já instalado no SD. A revisão atual é **4**. Se o relógio estiver incorreto, a conexão HTTPS pode falhar.
 
 Como alternativa, abra o Universal-Updater, selecione a [loja do BrunoOS](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore) e escolha **BrunoOS.cia**. O Universal-Updater usa seu próprio processo de instalação.
 

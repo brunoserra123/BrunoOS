@@ -1,12 +1,17 @@
-# BrunoOS 0.1.4
+# BrunoOS 0.1.5
 
 Menu de jogos e aplicativos instalados no cartão SD da família Nintendo 3DS e 2DS. Versão experimental para Luma3DS. O menu continua disponível sem Wi-Fi.
 
-## Teste de atualização 0.1.4
+## Correção de conexão e teste da atualização pelo Wi-Fi
 
-Esta revisão acrescenta o botão **Atualizar** no canto superior esquerdo da tela de toque da biblioteca. Toque nele ou aperte **SELECT** para consultar a versão disponível. O download e a instalação continuam exigindo confirmação. A inicialização do console e a saída dos jogos permanecem iguais.
+A versão 0.1.5 usa o serviço de nomes do próprio console, tenta outros endereços IPv4 do GitHub se a conexão falhar e separa os erros de rede, HTTP e TLS. Mantém o botão **Atualizar** no topo da tela de toque e o atalho **SELECT**. A inicialização e a saída dos jogos permanecem iguais.
 
-Quem já usa a versão 0.1.3 pode fazer o primeiro teste com **SELECT** e instalar 0.1.4 pelo Wi-Fi. O novo botão aparece após a atualização, ao reabrir o BrunoOS pelo ícone do HOME.
+Se a versão 0.1.3 ou 0.1.4 disser “GitHub indisponível”, use o Universal-Updater para obter o novo auxiliar, mesmo que a consulta no BrunoOS falhe.
+
+1. Pressione **X** no painel de atualizações ou abra o Universal-Updater no HOME. Se necessário, adicione a [loja BrunoOS](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore) no seletor de lojas. Confira se a ficha mostra **0.1.5**.
+2. Para testar o atualizador do BrunoOS, escolha **BrunoOS.3dsx**. Quando a cópia terminar, abra o BrunoOS pelo **Homebrew Launcher**. Confira a identificação **Auxiliar 0.1.5** na tela superior. O auxiliar abre a consulta automaticamente quando o ícone do HOME é mais antigo.
+3. Quando aparecer a versão, pressione **A** para baixar. Aguarde a conferência do pacote e confirme em **A**. Deixe o aparelho ligado até concluir.
+4. Como alternativa, a opção **BrunoOS.cia** no Universal-Updater instala diretamente o ícone do HOME. O aplicativo e o auxiliar são arquivos separados.
 
 ## Instalação
 
@@ -18,7 +23,7 @@ Quem já usa a versão 0.1.3 pode fazer o primeiro teste com **SELECT** e instal
 
 Ao abrir, o menu consulta [version.txt](./version.txt) pelo Wi-Fi. Pressione **SELECT** para ver o resultado. Se houver uma versão mais nova, siga as opções de **A** para abrir o auxiliar, baixar o arquivo e confirmar a instalação. Mantenha o console ligado durante a gravação.
 
-O auxiliar verifica a conexão HTTPS, o tamanho, o SHA-256, o identificador e a revisão do pacote. Só atualiza o BrunoOS já instalado no SD. A revisão atual é **4**. Se o relógio estiver incorreto, a conexão HTTPS pode falhar.
+O auxiliar verifica a conexão HTTPS, o tamanho, o SHA-256, o identificador e a revisão do pacote. Só atualiza o BrunoOS já instalado no SD. A revisão atual é **5**. Se o relógio estiver incorreto, a conexão HTTPS pode falhar.
 
 Como alternativa, abra o Universal-Updater, selecione a [loja do BrunoOS](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore) e escolha **BrunoOS.cia**. O Universal-Updater usa seu próprio processo de instalação.
 

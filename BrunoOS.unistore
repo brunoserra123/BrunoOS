@@ -1,0 +1,66 @@
+{
+  "storeInfo": {
+    "title": "BrunoOS",
+    "author": "Bruno",
+    "description": "Atualizações do BrunoOS para Nintendo 3DS e 2DS.",
+    "url": "https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore",
+    "file": "BrunoOS.unistore",
+    "version": 3,
+    "revision": 1004
+  },
+  "storeContent": [
+    {
+      "info": {
+        "title": "BrunoOS",
+        "author": "Bruno",
+        "description": "Escolha .cia para o ícone no menu HOME ou .3dsx para o Homebrew Launcher.",
+        "version": "v0.1.3",
+        "last_updated": "2026-12-29 at 22:55:34 (UTC)",
+        "category": [
+          "utility"
+        ],
+        "console": [
+          "3DS"
+        ],
+        "title_ids": [
+          1047378
+        ],
+        "installed_files": [
+          "/3ds/BrunoOS/BrunoOS.3dsx"
+        ],
+        "llm_generation": "yes"
+      },
+      "BrunoOS.cia": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.cia",
+          "output": "/3ds/Universal-Updater/BrunoOS-tmp/BrunoOS.cia"
+        },
+        {
+          "type": "installCia",
+          "file": "/3ds/Universal-Updater/BrunoOS-tmp/BrunoOS.cia"
+        },
+        {
+          "type": "deleteFile",
+          "file": "/3ds/Universal-Updater/BrunoOS-tmp/BrunoOS.cia"
+        }
+      ],
+      "BrunoOS.3dsx": [
+        {
+          "type": "downloadFile",
+          "file": "https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.3dsx",
+          "output": "/3ds/Universal-Updater/BrunoOS-tmp/BrunoOS.3dsx.part"
+        },
+        {
+          "type": "copy",
+          "source": "/3ds/Universal-Updater/BrunoOS-tmp/BrunoOS.3dsx.part",
+          "destination": "/3ds/BrunoOS/BrunoOS.3dsx"
+        },
+        {
+          "type": "deleteFile",
+          "file": "/3ds/Universal-Updater/BrunoOS-tmp/BrunoOS.3dsx.part"
+        }
+      ]
+    }
+  ]
+}

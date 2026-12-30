@@ -6,16 +6,16 @@
     "url": "https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore",
     "file": "BrunoOS.unistore",
     "version": 3,
-    "revision": 1016
+    "revision": 1017
   },
   "storeContent": [
     {
       "info": {
         "title": "BrunoOS",
         "author": "Bruno",
-        "description": "Escolha .cia para o ícone no menu HOME ou .3dsx para o Homebrew Launcher.",
-        "version": "v0.1.15",
-        "last_updated": "2026-12-30 at 05:51:16 (UTC)",
+        "description": "O .cia instala o Games no HOME. O .3dsx é o auxiliar. Para instalar o retorno opcional, abra o Games e use SELECT e depois L.",
+        "version": "v0.1.16",
+        "last_updated": "2026-12-30 at 07:28:26 (UTC)",
         "category": [
           "utility"
         ],

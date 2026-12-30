@@ -1,6 +1,19 @@
-# BrunoOS 0.1.12
+# BrunoOS 0.1.13
 
 Biblioteca de jogos e aplicativos do cartão SD para Nintendo 3DS e 2DS com Luma3DS. O menu funciona offline. Esta é uma versão experimental.
+
+## Biblioteca no Nativo 0.3
+
+O Nativo abre na biblioteca. O Games 0.1.13 cria e atualiza a lista no próprio cartão quando termina de carregar os títulos. A lista em `/3ds/BrunoOS/games.bin` contém identificadores, nomes e miniaturas. Ela fica no console. O Nativo consulta a lista offline. Para iniciar uma partida, use **BrunoOS Games**, que tem acesso aos serviços de execução do 3DS.
+
+1. Abra **BrunoOS Games** pelo ícone do HOME. Aperte **SELECT** e depois **R** para buscar as versões.
+2. Atualize o **Auxiliar** se a Central pedir. Depois selecione **BrunoOS Games** e instale a 0.1.13. Confirme cada instalação com **A** quando a tela pedir.
+3. Abra o Games atualizado e espere a biblioteca aparecer. Volte à Central e instale **BrunoOS Nativo 0.3**.
+4. Após a confirmação, desligue o console e ligue segurando **Y**. Solte o botão quando a biblioteca abrir. Você também pode usar o seletor ao ligar.
+
+No Nativo, use o direcional para escolher um título e **L/R** para trocar de página. **A** mostra como jogar. **X** abre as ferramentas, incluindo a calculadora. **Y** relê a lista. **SELECT** abre a ajuda de atualização. Se a lista estiver vazia ou antiga, abra o Games de novo e deixe a leitura terminar.
+
+Esta versão mantém o seletor manual e não substitui o Rosalina. O retorno automático após encerrar uma partida depende de um módulo separado.
 
 ## Central de atualizações
 
@@ -8,8 +21,8 @@ No seletor manual, toque em **Atualizações** ou pressione **R**. Dentro do Gam
 
 | Componente | Versão | O que a central atualiza |
 | --- | --- | --- |
-| Games | 0.1.12 | Aplicativo instalado no SD, acessível pelo HOME |
-| Nativo | 0.2 | Aplicativo offline em `/luma/payloads/y_BrunoOS-Nativo.firm` |
+| Games | 0.1.13 | Aplicativo instalado no SD, acessível pelo HOME |
+| Nativo | 0.3 | Aplicativo offline em `/luma/payloads/y_BrunoOS-Nativo.firm` |
 | Seletor | Revisão 4 | Menu de escolha manual em `/boot.3dsx` |
 
 1. Selecione um componente por toque ou com **↑ / ↓**. Confira a versão instalada e a disponível.

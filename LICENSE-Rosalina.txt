@@ -1,4 +1,4 @@
-BrunoOS • Retorno R2 para Rosalina do Luma3DS v13.5
+BrunoOS • Retorno R3 para Rosalina do Luma3DS v13.5
 Modificação independente de 30 de dezembro de 2026. Sem garantia.
 O LumaTeam mantém o projeto original. Esta edição foi modificada pelo
 projeto BrunoOS para tentar voltar ao BrunoOS Games após fechar um jogo.

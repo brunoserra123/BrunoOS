@@ -1,17 +1,23 @@
-# BrunoOS 0.1.6
+# BrunoOS 0.1.7
 
 Menu de jogos e aplicativos instalados no cartão SD da família Nintendo 3DS e 2DS. Versão experimental para Luma3DS. O menu continua disponível sem Wi-Fi.
 
-## Correção de conexão e teste da atualização pelo Wi-Fi
+## Bateria na tela superior
 
-A versão 0.1.6 evita descartar uma conexão pronta quando o [3DS ainda indica uma operação em andamento](https://github.com/devkitPro/libctru/issues/412). Em caso de falha de conexão, a tela pode exibir um código para diagnóstico. O aplicativo usa o serviço de nomes do próprio console, tenta outros endereços IPv4 do GitHub se a conexão falhar e separa os erros de rede, HTTP e TLS. Mantém o botão **Atualizar** no topo da tela de toque e o atalho **SELECT**. A inicialização e a saída dos jogos permanecem iguais.
+A versão 0.1.7 mostra a porcentagem de bateria na biblioteca e na tela de atualizações. O sinal **+** indica carregamento. Se o console informar apenas o nível, o indicador mostra uma escala de 0 a 5. Se nenhum dos serviços responder, ele mostra **--**. A verificação de carga antes da instalação continua independente do indicador.
 
-Se a versão anterior mostrar “GitHub indisponível” ou “Rede: conexão com o GitHub falhou”, use o Universal-Updater para obter o novo auxiliar, mesmo que a consulta no BrunoOS falhe.
+## Atualizar a partir da 0.1.6
 
-1. Pressione **X** no painel de atualizações ou abra o Universal-Updater no HOME. Se necessário, adicione a [loja BrunoOS](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore) no seletor de lojas. Confira se a ficha mostra **0.1.6**.
-2. Para testar o atualizador do BrunoOS, escolha **BrunoOS.3dsx**. Quando a cópia terminar, abra o BrunoOS pelo **Homebrew Launcher**. Confira a identificação **Auxiliar 0.1.6** na tela superior. O auxiliar abre a consulta automaticamente quando o ícone do HOME é mais antigo.
-3. Quando aparecer a versão, pressione **A** para baixar. Aguarde a conferência do pacote e confirme em **A**. Deixe o aparelho ligado até concluir.
-4. Como alternativa, a opção **BrunoOS.cia** no Universal-Updater instala diretamente o ícone do HOME. O aplicativo e o auxiliar são arquivos separados.
+1. Com o Wi-Fi conectado, pressione **SELECT** no BrunoOS ou toque em **Atualizar**. Se abriu o painel antes da publicação, pressione **A** em **Verificar novamente**.
+2. Confira **v0.1.7** e pressione **A** para abrir o atualizador. A tela pode mostrar **Auxiliar 0.1.6**. Esse é o aplicativo que faz a instalação.
+3. Em **Baixar a atualização**, pressione **A**. Espere o pacote ser conferido e confirme **Instalar agora** com **A**. Mantenha o console ligado até o fim da gravação.
+4. Pressione **A** para abrir o BrunoOS. Confira **0.1.7 CIA** no alto da biblioteca ou **Instalado no HOME 0.1.7** em **SELECT**.
+
+A atualização pelo BrunoOS troca o aplicativo do HOME. O auxiliar 0.1.6 pode permanecer no cartão.
+
+## Se o auxiliar estiver ausente ou desatualizado
+
+Abra o Universal-Updater e selecione a [loja BrunoOS](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore). Baixe **BrunoOS.3dsx**. Quando a cópia terminar, abra **BrunoOS** pelo Homebrew Launcher para atualizar um ícone anterior. Em caso de falha de conexão, anote a mensagem e o código exibido.
 
 ## Instalação
 
@@ -23,7 +29,7 @@ Se a versão anterior mostrar “GitHub indisponível” ou “Rede: conexão co
 
 Ao abrir, o menu consulta [version.txt](./version.txt) pelo Wi-Fi. Pressione **SELECT** para ver o resultado. Se houver uma versão mais nova, siga as opções de **A** para abrir o auxiliar, baixar o arquivo e confirmar a instalação. Mantenha o console ligado durante a gravação.
 
-O auxiliar verifica a conexão HTTPS, o tamanho, o SHA-256, o identificador e a revisão do pacote. Só atualiza o BrunoOS já instalado no SD. A revisão atual é **6**. Se o relógio estiver incorreto, a conexão HTTPS pode falhar.
+O auxiliar verifica a conexão HTTPS, o tamanho, o SHA-256, o identificador e a revisão do pacote. Só atualiza o BrunoOS já instalado no SD. A revisão atual é **7**. Se o relógio estiver incorreto, a conexão HTTPS pode falhar.
 
 Como alternativa, abra o Universal-Updater, selecione a [loja do BrunoOS](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore) e escolha **BrunoOS.cia**. O Universal-Updater usa seu próprio processo de instalação.
 

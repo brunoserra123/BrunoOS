@@ -1,15 +1,44 @@
-# BrunoOS 0.1.11
+# BrunoOS 0.1.12
 
-Menu de jogos e aplicativos instalados no cartão SD da família Nintendo 3DS e 2DS. Versão experimental para Luma3DS. O menu continua disponível sem Wi-Fi.
+Biblioteca de jogos e aplicativos do cartão SD para Nintendo 3DS e 2DS com Luma3DS. O menu funciona offline. Esta é uma versão experimental.
 
-## 0.1.11 • Carrossel e grade com detalhes
+## Central de atualizações
+
+No seletor manual, toque em **Atualizações** ou pressione **R**. Dentro do Games, use **SELECT** ou **Ajustes → Atualizar BrunoOS**. Para consultar o GitHub, conecte o console ao Wi-Fi e confira a data e a hora.
+
+| Componente | Versão | O que a central atualiza |
+| --- | --- | --- |
+| Games | 0.1.12 | Aplicativo instalado no SD, acessível pelo HOME |
+| Nativo | 0.2 | Aplicativo offline em `/luma/payloads/y_BrunoOS-Nativo.firm` |
+| Seletor | Revisão 4 | Menu de escolha manual em `/boot.3dsx` |
+
+1. Selecione um componente por toque ou com **↑ / ↓**. Confira a versão instalada e a disponível.
+2. Pressione **A** para baixar. Se o Games pedir para abrir o auxiliar, confirme e siga a indicação da tela. Se houver atualização do auxiliar, faça essa etapa primeiro pelo Games.
+3. Aguarde a verificação. Na tela de confirmação, **A** cria o backup e instala. **B** cancela antes de gravar. Mantenha o console ligado e o cartão inserido durante a gravação.
+4. Ao terminar, aperte **A** para abrir o Games ou voltar à central. **R** consulta as versões novamente. O seletor atualizado aparece na próxima inicialização.
+
+O Nativo recebe a atualização pela central. Ele próprio continua offline. O seletor espera sua escolha, sem contagem regressiva. O arquivo de inicialização do Luma (`boot.firm`), suas configurações e a NAND ficam fora da atualização.
+
+### Backup e recuperação
+
+Antes de atualizar, a central guarda a versão anterior em `/3ds/BrunoOS/backups/`. Para Games, baixa e verifica o instalador anterior do histórico deste repositório. Para Nativo, seletor e auxiliar, guarda o arquivo que estava no cartão. Jogos e saves ficam fora do backup. Se não reconhecer a versão ou não conseguir criar o backup, interrompe a operação.
+
+Em caso de interrupção durante a gravação, pode ser necessário restaurar manualmente. Com o console desligado, preserve os arquivos do cartão e copie a versão anterior do componente para o caminho correspondente, com o nome original. Para Games, use o instalador de backup com o FBI. Se o seletor não abrir, ligue segurando **SELECT**, desative **Hbmenu autoboot** e salve com **START** para voltar ao HOME.
+
+A central consulta [central.txt](./central.txt) e verifica HTTPS, tamanho, SHA-256 e identidade do pacote. A confiança depende da conta que publica a versão no GitHub. [version.txt](./version.txt) mantém a consulta de versões anteriores. O auxiliar é independente do ícone do HOME. Atualizações manuais por outras ferramentas seguem o procedimento próprio dessas ferramentas.
+
+## Instalação e compatibilidade
+
+1. Guarde [BrunoOS.3dsx](./BrunoOS.3dsx) em `/3ds/BrunoOS/BrunoOS.3dsx`. Conserve esse auxiliar no cartão.
+2. Para a primeira instalação do Games, instale [BrunoOS.cia](./BrunoOS.cia) pelo FBI e abra o ícone no HOME.
+3. O seletor e o Nativo são opcionais. A central atualiza instalações reconhecidas. Não substitua um arquivo de inicialização de outro aplicativo. A [loja do Universal-Updater](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore) oferece o Games e o auxiliar.
+
+## Carrossel e grade com detalhes
 
 - Na biblioteca sem filtros, pressione **B** para alternar entre **Carrossel** e **Grade**. Também é possível tocar no nome do outro visual no rodapé ou em **Ajustes → Visual da biblioteca**. O jogo selecionado se mantém na troca e o cartão guarda o visual preferido.
 - Use **R** para a próxima página e **L** para a anterior. São 12 títulos por página na grade e grupos de 7 no carrossel. Na última página, **R** volta à primeira. Toque nas categorias para filtrar.
 - A grade mostra 4 colunas e 3 linhas. Toque num título para selecioná-lo e toque de novo ou aperte **A** para abrir. A tela de cima mostra a capa, o nome, a categoria, o tamanho e o código quando disponíveis. A barra mostra a posição do jogo na lista.
 - A capa selecionada ocupa **160 × 144 pixels** nos dois visuais. Os JPEGs desse tamanho aparecem em cores de 24 bits, sem redimensionamento.
-
-O BrunoOS reutiliza as capas já salvas no cartão. A atualização pelo menu HOME instala apenas o aplicativo de jogos e preserva as configurações de inicialização. O atualizador desta versão não instala arquivos de sistema nem atualiza o BrunoOS Nativo.
 
 ### Envio pelo Wi-Fi e último jogo selecionado
 
@@ -23,13 +52,6 @@ Ao reabrir o BrunoOS, a seleção volta ao último título iniciado por ele se a
 ### Biblioteca com carrossel
 
 A tela de cima mostra o jogo selecionado e os títulos vizinhos, o tamanho quando disponível, a carga da bateria, o relógio, o sinal do Wi-Fi e o espaço usado e total do SD. A tela de toque reúne a busca, os atalhos e as categorias. A seleção pode incluir aplicativos além dos jogos. No carrossel, toque em 3DS para ver a lista completa. Na grade, use Todos para a lista completa e 3DS para o filtro de títulos dessa categoria.
-
-### Atualizar pelo Wi-Fi
-
-1. Abra o BrunoOS no HOME com o Wi-Fi conectado e aperte **SELECT** ou toque em **Ajustes → Atualizar BrunoOS**. Confira **v0.1.11**.
-2. Pressione **A** para abrir o auxiliar. Se ele mostrar 0.1.6, 0.1.7, 0.1.8, 0.1.9 ou 0.1.10 na tela de cima, confira a versão do download na tela de baixo. O auxiliar e o ícone do HOME têm versões independentes.
-3. Aperte **A** para baixar, espere a verificação e pressione **A** em **Instalar agora**. Mantenha o console ligado até o fim da gravação.
-4. Pressione **A** para abrir e confira **BrunoOS 0.1.11** no alto da biblioteca.
 
 ### Ativar as capas
 
@@ -48,26 +70,6 @@ A imagem baixada fica em `/3ds/BrunoOS/covers/ABCD.jpg`, com o código do jogo n
 
 Preferências e favoritos do painel são gravados localmente em dois arquivos alternados na pasta `/3ds/BrunoOS/`. A instalação preserva a configuração de inicialização e o funcionamento do botão HOME.
 
-## Se o auxiliar estiver ausente ou desatualizado
+## Componentes e testes
 
-Abra o Universal-Updater e selecione a [loja BrunoOS](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore). Baixe **BrunoOS.3dsx**. Quando a cópia terminar, abra **BrunoOS** pelo Homebrew Launcher para atualizar um ícone anterior. Em caso de falha de conexão, anote a mensagem e o código exibido.
-
-## Instalação
-
-1. Guarde [BrunoOS.3dsx](./BrunoOS.3dsx) em `/3ds/BrunoOS/BrunoOS.3dsx` no SD. É o auxiliar usado para atualizar o ícone do HOME.
-2. Instale [BrunoOS.cia](./BrunoOS.cia) com o FBI. Mantenha o auxiliar no cartão.
-3. Abra o ícone no HOME. Use **L/R** para mudar de página, **A** para abrir um jogo e **START** para sair.
-
-## Atualizações pelo console
-
-Ao abrir, o menu consulta [version.txt](./version.txt) pelo Wi-Fi. Pressione **SELECT** para ver o resultado. Se houver uma versão mais nova, siga as opções de **A** para abrir o auxiliar, baixar o arquivo e confirmar a instalação. Mantenha o console ligado durante a gravação.
-
-O auxiliar verifica a conexão HTTPS, o tamanho, o SHA-256, o identificador e a revisão do pacote. Só atualiza o BrunoOS já instalado no SD. A revisão atual é **11**. Se o relógio estiver incorreto, a conexão HTTPS pode falhar.
-
-Como alternativa, abra o Universal-Updater, selecione a [loja do BrunoOS](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore) e escolha **BrunoOS.cia**. O Universal-Updater usa seu próprio processo de instalação.
-
-## Versão e componentes
-
-O pacote público mantém a inicialização do console como está. O aplicativo usa stb_image 2.34 sob a opção de domínio público para decodificar JPEG. A consulta de atualização acessa o GitHub para obter informações de versão e, sob solicitação, o instalador.
-
-Esta compilação usa [Mbed TLS 3.6.8](./LICENSE-MbedTLS.txt) sob a licença Apache 2.0, com configuração de cliente TLS para 3DS. Os testes de menu e atualização foram feitos por simulação de serviços ARM. A operação no aparelho ainda precisa ser confirmada.
+O aplicativo usa stb_image 2.34 sob a opção de domínio público para JPEG e [Mbed TLS 3.6.8](./LICENSE-MbedTLS.txt) sob a licença Apache 2.0. Os testes de atualização e navegação foram feitos com serviços simulados em ARM. A atualização pelo Wi-Fi ainda precisa ser confirmada no console.

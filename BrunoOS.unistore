@@ -6,7 +6,7 @@
     "url": "https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore",
     "file": "BrunoOS.unistore",
     "version": 3,
-    "revision": 1012
+    "revision": 1013
   },
   "storeContent": [
     {
@@ -14,8 +14,8 @@
         "title": "BrunoOS",
         "author": "Bruno",
         "description": "Escolha .cia para o ícone no menu HOME ou .3dsx para o Homebrew Launcher.",
-        "version": "v0.1.11",
-        "last_updated": "2026-12-30 at 03:27:40 (UTC)",
+        "version": "v0.1.12",
+        "last_updated": "2026-12-30 at 04:19:35 (UTC)",
         "category": [
           "utility"
         ],

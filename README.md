@@ -1,8 +1,14 @@
-# BrunoOS 0.1.9
+# BrunoOS 0.1.10
 
 Menu de jogos e aplicativos instalados no cartão SD da família Nintendo 3DS e 2DS. Versão experimental para Luma3DS. O menu continua disponível sem Wi-Fi.
 
-## 0.1.9 • Envio pelo Wi-Fi e último jogo selecionado
+## 0.1.10 • Capas em resolução original
+
+A capa central do carrossel agora ocupa **160 × 144 pixels** na tela de cima. Antes, ocupava 95 × 99. Os JPEGs desse tamanho aparecem em cores de 24 bits, sem redimensionamento. O brilho da moldura e a estrela de favorito ficam fora da arte. Imagens de outras proporções mantêm o formato original.
+
+O BrunoOS reutiliza as capas já salvas no cartão. A atualização pelo menu HOME instala apenas o aplicativo de jogos e preserva as configurações de inicialização. O atualizador desta versão não instala arquivos de sistema nem atualiza o BrunoOS Nativo.
+
+### Envio pelo Wi-Fi e último jogo selecionado
 
 1. Com o BrunoOS aberto, toque em **Receber** na barra de cima da tela inferior e aperte **A**. O receptor começa desligado. Depois da primeira ativação ele inicia toda vez que você abre o BrunoOS. **B** volta à biblioteca sem interromper o envio.
 2. No celular ou computador da mesma rede, abra o endereço completo exibido no console. Digite o PIN de oito dígitos na página e escolha os arquivos CIA. Use somente uma rede privada de confiança. O endereço é local e o HTTP transmite os dados e o PIN sem criptografia. O PIN fica salvo no cartão. **Receber → X** desativa o receptor e permite gerar outro PIN na próxima ativação.
@@ -17,10 +23,10 @@ A tela de cima mostra o jogo selecionado e os títulos vizinhos, o tamanho quand
 
 ### Atualizar pelo Wi-Fi
 
-1. Abra o BrunoOS no HOME com o Wi-Fi conectado e aperte **SELECT** ou toque em **Atualizar**. Confira **v0.1.9**.
-2. Pressione **A** para abrir o auxiliar. Se ele mostrar 0.1.6, 0.1.7 ou 0.1.8 na tela de cima, confira a versão do download na tela de baixo. O auxiliar e o ícone do HOME têm versões independentes.
+1. Abra o BrunoOS no HOME com o Wi-Fi conectado e aperte **SELECT** ou toque em **Atualizar**. Confira **v0.1.10**.
+2. Pressione **A** para abrir o auxiliar. Se ele mostrar 0.1.6, 0.1.7, 0.1.8 ou 0.1.9 na tela de cima, confira a versão do download na tela de baixo. O auxiliar e o ícone do HOME têm versões independentes.
 3. Aperte **A** para baixar, espere a verificação e pressione **A** em **Instalar agora**. Mantenha o console ligado até o fim da gravação.
-4. Pressione **A** para abrir e confira **BrunoOS 0.1.9** no alto da biblioteca.
+4. Pressione **A** para abrir e confira **BrunoOS 0.1.10** no alto da biblioteca.
 
 ### Ativar as capas
 
@@ -53,7 +59,7 @@ Abra o Universal-Updater e selecione a [loja BrunoOS](https://raw.githubusercont
 
 Ao abrir, o menu consulta [version.txt](./version.txt) pelo Wi-Fi. Pressione **SELECT** para ver o resultado. Se houver uma versão mais nova, siga as opções de **A** para abrir o auxiliar, baixar o arquivo e confirmar a instalação. Mantenha o console ligado durante a gravação.
 
-O auxiliar verifica a conexão HTTPS, o tamanho, o SHA-256, o identificador e a revisão do pacote. Só atualiza o BrunoOS já instalado no SD. A revisão atual é **9**. Se o relógio estiver incorreto, a conexão HTTPS pode falhar.
+O auxiliar verifica a conexão HTTPS, o tamanho, o SHA-256, o identificador e a revisão do pacote. Só atualiza o BrunoOS já instalado no SD. A revisão atual é **10**. Se o relógio estiver incorreto, a conexão HTTPS pode falhar.
 
 Como alternativa, abra o Universal-Updater, selecione a [loja do BrunoOS](https://raw.githubusercontent.com/brunoserra123/BrunoOS/main/BrunoOS.unistore) e escolha **BrunoOS.cia**. O Universal-Updater usa seu próprio processo de instalação.
 
